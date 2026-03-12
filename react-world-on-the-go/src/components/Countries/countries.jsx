@@ -5,9 +5,9 @@ import './countries.css';
 const Countries = ({ countriesPromise }) => {
     const [traveledCountries, setTraveledCountries] = useState([]);
     const countries = use(countriesPromise);
-    console.log(countries);
-    const handleTraveled = () => {
-        console.log('Traveled button clicked');
+    // console.log(countries);
+    const handleTraveled = (countryName) => {
+        console.log('Traveled button clicked for:', countryName);
     }
 
     return (

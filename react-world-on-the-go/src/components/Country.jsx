@@ -3,14 +3,15 @@ import './country.css';
 
 const Country = ({ country, handleTraveled }) => {
     const [visited, setVisited] = useState(false);
+    // console.log(handleTraveled);
     const handleVisited = () => {
-        handleTraveled();
         // if(visited == false){
         //     setVisited(true);
         // } else {            
         //     setVisited(false);
         // }
         setVisited(!visited);
+        handleTraveled(country.name.common);
     }
     return (
         <div className={`country ${visited && 'country-visited'}`}>
